@@ -53,7 +53,3 @@ A console summary as it runs, plus four timestamped files in `-ReportDir`:
 ## Requirements
 
 Windows PowerShell 5.1+ or PowerShell 7+. No external modules beyond what ships with Windows (`NetTCPIP`, `BitsTransfer`, `ScheduledTasks` — all built in).
-
-## License
-
-MIT — see [LICENSE](LICENSE).
